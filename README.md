@@ -109,5 +109,4 @@ ansible-playbook -i "YOUR_EC2_IP," playbook.yml
 ### 3. Continuous Integration
 All Pull Requests are automatically validated by GitHub Actions. **Note:** Any PR containing emojis in the codebase will automatically fail the pipeline due to strict UI constraints.
 
----
-*Lead Developer: Sahil Kasture*
+
